@@ -20,7 +20,7 @@
         "label": "Low health risk",
         "value": 3,
         "top_contributor": "NO2",
-        "pollutant_concentration": 20.12,
+        "pollutant_concentration": 17.73,
         "aq_advisory": false
     },
     "Sensor 16": {
@@ -132,7 +132,7 @@
         "label": "Low health risk",
         "value": 2,
         "top_contributor": "NO2",
-        "pollutant_concentration": 20.86,
+        "pollutant_concentration": 16.99,
         "aq_advisory": false
     },
     "Sensor 11": {
