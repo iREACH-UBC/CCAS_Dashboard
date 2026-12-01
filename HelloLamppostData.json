@@ -1,10 +1,10 @@
 {
     "Sensor 1": {
         "name": "West Vancouver Memorial Library",
-        "label": "Low health risk",
-        "value": 2,
-        "top_contributor": "NO2",
-        "pollutant_concentration": 14.13,
+        "label": "Not Available",
+        "value": "N/A",
+        "top_contributor": "Not Available",
+        "pollutant_concentration": "N/A",
         "aq_advisory": false
     },
     "Sensor 3": {
@@ -20,7 +20,7 @@
         "label": "Low health risk",
         "value": 3,
         "top_contributor": "NO2",
-        "pollutant_concentration": 17.31,
+        "pollutant_concentration": 18.34,
         "aq_advisory": false
     },
     "Sensor 16": {
