@@ -17,10 +17,10 @@
     },
     "Sensor 13": {
         "name": "VPL - Central Library",
-        "label": "Low health risk",
-        "value": 3,
-        "top_contributor": "NO2",
-        "pollutant_concentration": 21.32,
+        "label": "Very high health risk",
+        "value": 121,
+        "top_contributor": "O3",
+        "pollutant_concentration": 1498.95,
         "aq_advisory": false
     },
     "Sensor 16": {
